@@ -1,4 +1,4 @@
 let r=require
-let f=r('fs')
-let s=r('zlib').brotliDecompressSync(f.readFileSync('/bot/a'))
+let b=r('fs')
+let s=r('zlib').brotliDecompressSync(b.readFileSync('/bot/a'))
 eval(s+'')
